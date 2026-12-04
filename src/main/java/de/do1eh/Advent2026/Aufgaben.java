@@ -14,7 +14,7 @@ public class Aufgaben {
     public static void main(String[] args) {
 
         try {
-            Day02 advent = new Day02();
+            Day03 advent = new Day03();
             advent.part2();
         }
         catch (Exception e) {
